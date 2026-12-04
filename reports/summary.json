@@ -1,0 +1,45 @@
+{
+  "rows": 30129,
+  "stores": 83,
+  "weeks": 121,
+  "own_elasticities": {
+    "naive (own price only)": {
+      "tropicana": -4.229,
+      "minute.maid": -4.599,
+      "dominicks": -4.987
+    },
+    "full model": {
+      "tropicana": -2.619,
+      "minute.maid": -3.1,
+      "dominicks": -3.399
+    },
+    "true": {
+      "tropicana": -2.6,
+      "minute.maid": -3.1,
+      "dominicks": -3.4
+    }
+  },
+  "true_inside_ci": "9/9",
+  "income_interaction": {
+    "tropicana": {
+      "est": 0.507,
+      "se": 0.019
+    },
+    "minute.maid": {
+      "est": 0.562,
+      "se": 0.019
+    },
+    "dominicks": {
+      "est": 0.534,
+      "se": 0.019
+    }
+  },
+  "true_income_slope": 0.55,
+  "tropicana_cut": {
+    "gain_units": 3289.0,
+    "from_competitors_share": 0.448,
+    "category_expansion_share": 0.552,
+    "category_revenue_change": 0.0368,
+    "retailer_margin_change": -0.1274
+  }
+}
